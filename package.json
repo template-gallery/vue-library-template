@@ -4,8 +4,8 @@
   "description": "This is a minimum template for developing Vue Component package.",
   "keywords": [
     "library",
-    "vue3",
-    "vite-plus-starter"
+    "vite-plus-starter",
+    "vue3"
   ],
   "license": "MIT",
   "repository": "template-gallery/vue-library-template",

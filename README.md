@@ -43,7 +43,7 @@ deno install npm:@heyq02/vue-library-template
 </template>
 
 <script setup lang="ts">
-import { Button } from "@heyq02/vue-library-template"
+import { Button } from '@heyq02/vue-library-template'
 </script>
 ```
 
