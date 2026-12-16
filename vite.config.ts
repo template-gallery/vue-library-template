@@ -1,7 +1,7 @@
 import { liangmi } from '@liangmi/vp-config'
 import vue from '@vitejs/plugin-vue'
-import { playwright } from '@vitest/browser-playwright'
 import Vue from 'unplugin-vue/rolldown'
+import { playwright } from 'vite-plus/test/browser-playwright'
 
 export default liangmi({
   plugins: [vue()],
@@ -30,7 +30,6 @@ export default liangmi({
     root: '.',
     browser: {
       enabled: true,
-      // @ts-ignore
       provider: playwright(),
       instances: [{ browser: 'chromium' }],
       headless: true
