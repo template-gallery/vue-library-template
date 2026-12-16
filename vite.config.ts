@@ -1,8 +1,10 @@
 import { liangmi } from '@liangmi/vp-config'
+import vue from '@vitejs/plugin-vue'
 import { playwright } from '@vitest/browser-playwright'
 import Vue from 'unplugin-vue/rolldown'
 
 export default liangmi({
+  plugins: [vue()],
   pack: {
     format: ['esm', 'cjs'],
     fixedExtension: false,

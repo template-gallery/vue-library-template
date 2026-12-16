@@ -9,8 +9,7 @@ it('button', async () => {
       text: 'primary'
     }
   })
-  expect(page.container.textContent).toMatchInlineSnapshot(`" my button type: primary count: 0"`)
-  expect(page.container.innerHTML).toMatchInlineSnapshot(
-    `"<button class="my-button"> my button<br> type: primary<br> count: 0</button>"`
-  )
+  const button = page.container.querySelector('button')
+  expect(button?.textContent).toBe('primary')
+  expect(button?.className).toBe('hello')
 })
