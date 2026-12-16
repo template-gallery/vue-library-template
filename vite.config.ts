@@ -8,7 +8,9 @@ export default liangmi({
   pack: {
     format: ['esm', 'cjs'],
     fixedExtension: false,
-    attw: true,
+    attw: {
+      excludeEntrypoints: ['./style.css']
+    },
     publint: true,
     sourcemap: true,
     target: 'es2015',
