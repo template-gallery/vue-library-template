@@ -1,0 +1,14 @@
+pnpm-lock.yaml
+  h_a57efa94f24ca5 954-955,2085,2134,2412,2599
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "9925f0b3a04c037b531e3bd6c0afcd623a8f7cae",
+  "prompts": {},
+  "humans": {
+    "h_a57efa94f24ca5": {
+      "author": "heyongqi10 <heyongqi10@jd.com>"
+    }
+  }
+}
