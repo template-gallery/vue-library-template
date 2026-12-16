@@ -1,4 +1,6 @@
 import { liangmi } from '@liangmi/vp-config'
+import { playwright } from '@vitest/browser-playwright'
+import Vue from 'unplugin-vue/rolldown'
 
 export default liangmi({
   pack: {
@@ -8,6 +10,26 @@ export default liangmi({
     publint: true,
     sourcemap: true,
     target: 'es2015',
-    unused: true
+    unused: true,
+    dts: {
+      generator: 'tsc',
+      tsc: {
+        vue: true
+      }
+    },
+    deps: {
+      onlyBundle: false
+    },
+    plugins: [Vue({ isProduction: true })]
+  },
+  test: {
+    root: '.',
+    browser: {
+      enabled: true,
+      // @ts-ignore
+      provider: playwright(),
+      instances: [{ browser: 'chromium' }],
+      headless: true
+    }
   }
 })

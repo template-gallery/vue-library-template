@@ -1,3 +1,3 @@
-export function fn() {
-  return 'Hello, Vite+!'
-}
+import Button from './button.vue'
+
+export { Button }
