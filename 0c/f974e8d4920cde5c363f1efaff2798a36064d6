@@ -1,0 +1,19 @@
+src/button.stories.ts
+  s_3cdbfb7733fcce::t_0b986dc64223f9 1-2,8
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "0cf974e8d4920cde5c363f1efaff2798a36064d6",
+  "prompts": {},
+  "sessions": {
+    "s_3cdbfb7733fcce": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "7d49a0b9-22bb-45b4-bdcb-73ef92a40266",
+        "model": "grok-4.6"
+      },
+      "human_author": "heyongqi10 <heyongqi10@jd.com>"
+    }
+  }
+}
