@@ -1,9 +1,9 @@
-# ts-library-template
+# vue-library-template
 
-[![Open on npmx.dev](https://npmx.dev/api/registry/badge/version/@heyq02/ts-library-template)](https://npmx.dev/package/@heyq02/ts-library-template)
-[![Open on npmx.dev](https://npmx.dev/api/registry/badge/downloads/@heyq02/ts-library-template)](https://npmx.dev/package/@heyq02/ts-library-template)
-[![Open on npmx.dev](https://npmx.dev/api/registry/badge/license/@heyq02/ts-library-template)](https://npmx.dev/package/@heyq02/ts-library-template)
-[![Open on npmx.dev](https://npmx.dev/api/registry/badge/updated/@heyq02/ts-library-template)](https://npmx.dev/package/@heyq02/ts-library-template)
+[![Open on npmx.dev](https://npmx.dev/api/registry/badge/version/@heyq02/vue-library-template)](https://npmx.dev/package/@heyq02/vue-library-template)
+[![Open on npmx.dev](https://npmx.dev/api/registry/badge/downloads/@heyq02/vue-library-template)](https://npmx.dev/package/@heyq02/vue-library-template)
+[![Open on npmx.dev](https://npmx.dev/api/registry/badge/license/@heyq02/vue-library-template)](https://npmx.dev/package/@heyq02/vue-library-template)
+[![Open on npmx.dev](https://npmx.dev/api/registry/badge/updated/@heyq02/vue-library-template)](https://npmx.dev/package/@heyq02/vue-library-template)
 
 This is a minimum template for developing Npm package.
 
@@ -13,22 +13,22 @@ This is a minimum template for developing Npm package.
 
 ```sh
 # ✨ Auto-detect
-npx nypm install @heyq02/ts-library-template
+npx nypm install @heyq02/vue-library-template
 
 # npm
-npm install @heyq02/ts-library-template
+npm install @heyq02/vue-library-template
 
 # yarn
-yarn add @heyq02/ts-library-template
+yarn add @heyq02/vue-library-template
 
 # pnpm
-pnpm add @heyq02/ts-library-template
+pnpm add @heyq02/vue-library-template
 
 # bun
-bun install @heyq02/ts-library-template
+bun install @heyq02/vue-library-template
 
 # deno
-deno install npm:@heyq02/ts-library-template
+deno install npm:@heyq02/vue-library-template
 ```
 
 <!-- /automd -->
@@ -66,11 +66,11 @@ fn()
 
 <!-- automd:contributors author="heyq02" license="MIT" -->
 
-Published under the [MIT](https://github.com/template-gallery/ts-library-template/blob/main/LICENSE) license.
-Made by [@heyq02](https://github.com/heyq02) and [community](https://github.com/template-gallery/ts-library-template/graphs/contributors) 💛
+Published under the [MIT](https://github.com/template-gallery/vue-library-template/blob/main/LICENSE) license.
+Made by [@heyq02](https://github.com/heyq02) and [community](https://github.com/template-gallery/vue-library-template/graphs/contributors) 💛
 <br><br>
-<a href="https://github.com/template-gallery/ts-library-template/graphs/contributors">
-<img src="https://contrib.rocks/image?repo=template-gallery/ts-library-template" />
+<a href="https://github.com/template-gallery/vue-library-template/graphs/contributors">
+<img src="https://contrib.rocks/image?repo=template-gallery/vue-library-template" />
 </a>
 
 <!-- /automd -->

@@ -1,5 +1,5 @@
 {
-  "name": "@heyq02/ts-library-template",
+  "name": "@heyq02/vue-library-template",
   "version": "0.0.1-beta.19",
   "description": "This is a minimum template for developing Npm package.",
   "keywords": [
@@ -8,7 +8,7 @@
     "vite-plus-starter"
   ],
   "license": "MIT",
-  "repository": "template-gallery/ts-library-template",
+  "repository": "template-gallery/vue-library-template",
   "files": [
     "dist"
   ],
