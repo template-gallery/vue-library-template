@@ -35,14 +35,16 @@
   },
   "devDependencies": {
     "@arethetypeswrong/core": "0.18.5",
-    "@liangmi/vp-config": "1.0.1",
+    "@liangmi/vp-config": "1.1.1",
     "@tsconfig/node24": "24.0.6",
-    "@types/node": "26.6.6",
-    "@vitest/coverage-v8": "5.1.1",
+    "@types/node": "26.6.12",
+    "@vitest/coverage-v8": "5.1.2",
     "publint": "0.3.25",
-    "typescript": "7.0.2",
+    "typescript": "6.0.3",
     "unplugin-unused": "0.6.0",
-    "vite-plus": "1.8.0"
+    "unplugin-vue": "8.0.1",
+    "vite-plus": "1.9.0",
+    "vue-tsc": "3.3.14"
   },
   "engines": {
     "node": ">=14"
