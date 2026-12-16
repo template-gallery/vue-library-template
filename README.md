@@ -5,7 +5,7 @@
 [![Open on npmx.dev](https://npmx.dev/api/registry/badge/license/@heyq02/vue-library-template)](https://npmx.dev/package/@heyq02/vue-library-template)
 [![Open on npmx.dev](https://npmx.dev/api/registry/badge/updated/@heyq02/vue-library-template)](https://npmx.dev/package/@heyq02/vue-library-template)
 
-This is a minimum template for developing Npm package.
+This is a minimum template for developing Vue Component package.
 
 ## Install
 
@@ -35,12 +35,16 @@ deno install npm:@heyq02/vue-library-template
 
 ## Usage
 
-<!-- automd:file src="./src/example.ts" code -->
+<!-- automd:file src="./src/example.vue" code -->
 
-```ts [example.ts]
-import { fn } from '@/index.js'
+```vue [example.vue]
+<template>
+  <Button text="Click me" />
+</template>
 
-fn()
+<script setup lang="ts">
+import { Button } from "@heyq02/vue-library-template"
+</script>
 ```
 
 <!-- /automd -->
