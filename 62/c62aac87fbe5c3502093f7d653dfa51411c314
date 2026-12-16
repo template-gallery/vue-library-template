@@ -1,0 +1,20 @@
+README.md
+  h_a57efa94f24ca5 8,38,40-43,45-47
+package.json
+  h_a57efa94f24ca5 4,7
+pnpm-lock.yaml
+  h_a57efa94f24ca5 2936,2985
+src/example.vue
+  h_a57efa94f24ca5 1-7
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "62c62aac87fbe5c3502093f7d653dfa51411c314",
+  "prompts": {},
+  "humans": {
+    "h_a57efa94f24ca5": {
+      "author": "heyongqi10 <heyongqi10@jd.com>"
+    }
+  }
+}
