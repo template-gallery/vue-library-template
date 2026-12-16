@@ -1,0 +1,19 @@
+vite.config.ts
+  s_3cdbfb7733fcce::t_d12b771b3f0512 11-13
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "d6cd2ede323b179e481212351a636a1468102394",
+  "prompts": {},
+  "sessions": {
+    "s_3cdbfb7733fcce": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "7d49a0b9-22bb-45b4-bdcb-73ef92a40266",
+        "model": "grok-4.6"
+      },
+      "human_author": "heyongqi10 <heyongqi10@jd.com>"
+    }
+  }
+}
