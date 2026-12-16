@@ -1,0 +1,31 @@
+.storybook/preview.ts
+  s_3cdbfb7733fcce::t_772bb5257dc3f4 1
+  s_3cdbfb7733fcce::t_4a6b87c3692f6d 6
+  s_3cdbfb7733fcce::t_27732b8cf37361 2-5
+  s_3cdbfb7733fcce::t_71e6ac6e4804c8 7
+.storybook/main.ts
+  s_3cdbfb7733fcce::t_b8283e565ee030 5-6
+  s_3cdbfb7733fcce::t_4a82ce28f216af 1
+  s_3cdbfb7733fcce::t_6e76484642d493 2-4
+  s_3cdbfb7733fcce::t_62a9187331168d 7-8
+src/button.stories.ts
+  s_3cdbfb7733fcce::t_0b6ce1a139dec9 1-13
+tsconfig.json
+  s_3cdbfb7733fcce::t_9563f801e6c298 4
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "464bbb188e64c34e5813f4e061d4ed041393da23",
+  "prompts": {},
+  "sessions": {
+    "s_3cdbfb7733fcce": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "7d49a0b9-22bb-45b4-bdcb-73ef92a40266",
+        "model": "grok-4.6"
+      },
+      "human_author": "heyongqi10 <heyongqi10@jd.com>"
+    }
+  }
+}
